@@ -1,0 +1,142 @@
+{
+    "restaurant": {
+        "brand_name": "Inferno Pizza",
+        "tagline": "The Hottest Slice in Town",
+        "location": "Pakistan",
+        "operational_modes": [
+            "Dine-in (Fiery Ambiance)",
+            "Contactless Home Delivery",
+            "Express Takeaway",
+            "Digital Ordering (Web/App)",
+            "Event Catering",
+            "VIP Birthday Hosting",
+            "Corporate Bulk Orders",
+            "Regional Franchising"
+        ]
+    },
+    "payment_ecosystem": {
+        "offline": [
+            "Cash on Delivery",
+            "In-Store Credit/Debit Card"
+        ],
+        "online": [
+            "Direct Web Portal Payment",
+            "Secure App Checkout"
+        ],
+        "wallets": [
+            "EasyPaisa",
+            "JazzCash",
+            "SadaPay",
+            "Nayapay"
+        ]
+    },
+    "menu": {
+        "signature_pizzas": {
+            "Magma_Royale_Range": [
+                {
+                    "name": "Inferno Classic",
+                    "description": "Premium smoked chicken, beef pepperoni, garden fresh onions, bell peppers, mushrooms, and black olives over our signature Inferno marinara."
+                },
+                {
+                    "name": "Lava Blend",
+                    "description": "A powerhouse of Chicken Tikka, Fajita, and Smoked Chicken chunks with a veggie medley and double mozzarella."
+                },
+                {
+                    "name": "The Euro Sizzle",
+                    "description": "Savory chicken sausage, olives, mushrooms, and sun-ripened tomatoes for a continental taste."
+                },
+                {
+                    "name": "Blazing Beef Load",
+                    "description": "Double helpings of beef pepperoni and sausages with a heavy layer of mushrooms and onions."
+                },
+                {
+                    "name": "Cinder-Drift Ranch",
+                    "description": "A fusion of Chicken Mughlai and Arabic Kebaps drizzled with our signature creamy Ember-Ranch sauce."
+                },
+                {
+                    "name": "Volcanic Heat (Extra Spicy)",
+                    "description": "Buffalo chicken meets red Habanero kick. Topped with cilantro and spicy jalapeños."
+                }
+            ],
+            "Deep_Burn_Specials": [
+                {
+                    "name": "The Scorched Fold",
+                    "description": "New York style giant pepperoni slices on a foldable thin crust."
+                },
+                {
+                    "name": "Phantom Fire",
+                    "description": "Spicy Tikka and Sausages with a hidden layer of Jalapeño heat and extra cheese."
+                },
+                {
+                    "name": "Smoking Fajita",
+                    "description": "Zesty fajita chicken with flame-grilled capsicum and onions."
+                }
+            ],
+            "Inferno_Crust_Series": [
+                {
+                    "name": "The Eruption (Chicken)",
+                    "description": "Large stuffed-crust with hidden Seekh Kababs, extra Mughlai chicken, and a cheese explosion."
+                },
+                {
+                    "name": "The Eruption (Beef)",
+                    "description": "Large stuffed-crust featuring ground beef, pepperoni, and a molten cheese center."
+                }
+            ]
+        },
+        "starters_and_sides": [
+            {
+                "name": "Inferno Garlic Planks",
+                "description": "Hand-stretched bread infused with herb-garlic butter."
+            },
+            {
+                "name": "Cheesy Ember-Bread",
+                "description": "Garlic bread smothered in a thick layer of melted mozzarella."
+            },
+            {
+                "name": "Flame-Crisp Wedges",
+                "description": "Potato wedges seasoned with our secret Inferno spice rub."
+            },
+            {
+                "name": "Fire-Bite Nuggets",
+                "description": "Golden crispy chicken breast bites served with a dip."
+            }
+        ],
+        "winged_flavors": [
+            "Signature Plain",
+            "Garlic Mayo Sear",
+            "Hickory BBQ Smoke",
+            "Zesty Jalapeño Ranch",
+            "Habanero Heat-Wave"
+        ],
+        "pasta_melts": [
+            {
+                "name": "Creamy BBQ Pasta",
+                "description": "Penne pasta tossed in BBQ-Ranch with Tikka chunks and baked cheese."
+            },
+            {
+                "name": "Red-Heat Pasta",
+                "description": "Fajita chicken and jalapeños in a spicy red garlic sauce."
+            }
+        ],
+        "sweet_finish": [
+            {
+                "name": "Molten Lava Peak",
+                "description": "Warm chocolate cake with a gooey, flowing center."
+            }
+        ]
+    },
+    "bundles_and_deals": {
+        "Solo_Packs": {
+            "The Inferno Box": "1 Regular Pizza + Crinkle Fries + 3 Garlic Breads + 1 Dip",
+            "Big Slice Combo": "20-inch Mega Slice + Fries + Garlic Bread + Dip"
+        },
+        "Group_Savings": {
+            "Twin Torch": "2 Small, Medium, or Large pizzas at a bundled price.",
+            "Volcanic Family Deal": "Large Pizza + 6 Garlic Breads + Lava Cake + 1.5L Drink"
+        },
+        "Limited_Promos": {
+            "Pocket Inferno": "Convenient hand-held pizza pockets for on-the-go snacking.",
+            "The Deep Pan Supreme": "Our thickest, cheesiest dough available in Large only."
+        }
+    }
+}
